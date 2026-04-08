@@ -1,0 +1,21 @@
+# Foldery kompilacji
+build/
+.cache/
+bin/
+
+# Pliki wykonywalne
+*.exe
+*.out
+*.app
+
+# Pliki konfiguracyjne edytorów i bazy danych LSP
+.vscode/
+compile_commands.json
+.idea/
+
+# Pliki tymczasowe CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
